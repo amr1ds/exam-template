@@ -1,9 +1,8 @@
 bin/
 obj/
-Orders.sln
-Server/
-Client/
-!files/
 .vs/
 .idea/
 *.user
+/Orders.sln
+/Server/
+/Client/
