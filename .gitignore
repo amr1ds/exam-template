@@ -1,0 +1,9 @@
+bin/
+obj/
+Orders.sln
+Server/
+Client/
+!files/
+.vs/
+.idea/
+*.user
